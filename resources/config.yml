@@ -1,0 +1,14 @@
+---
+#Cobble Breaker plugin by HiroTeam | Plugin de Cobble Breaker par la HiroTeam
+#██╗░░██╗██╗██████╗░░█████╗░████████╗███████╗░█████╗░███╗░░░███╗
+#██║░░██║██║██╔══██╗██╔══██╗╚══██╔══╝██╔════╝██╔══██╗████╗░████║
+#███████║██║██████╔╝██║░░██║░░░██║░░░█████╗░░███████║██╔████╔██║
+#██╔══██║██║██╔══██╗██║░░██║░░░██║░░░██╔══╝░░██╔══██║██║╚██╔╝██║
+#██║░░██║██║██║░░██║╚█████╔╝░░░██║░░░███████╗██║░░██║██║░╚═╝░██║
+#╚═╝░░╚═╝╚═╝╚═╝░░╚═╝░╚════╝░░░░╚═╝░░░╚══════╝╚═╝░░╚═╝╚═╝░░░░░╚═╝
+#description:
+#ENG: cobble breaker plugin which transforms the compressed cobble into the desired ore
+#FRA: plugin de cobble breaker qui permet de transformer la cobble compréssé en minerai désiré
+cobblebreaker: "1:0" #Block of cobble breaker | bloc de cobble compresseur
+itemcompress: "5:0" #cobble compress item | Item cobble compréssé
+messagenocompress: "§cYou haven't got cobble compress"

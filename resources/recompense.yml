@@ -1,0 +1,30 @@
+---
+#Cobble Breaker plugin by HiroTeam | Plugin de Cobble Breaker par la HiroTeam
+#██╗░░██╗██╗██████╗░░█████╗░████████╗███████╗░█████╗░███╗░░░███╗
+#██║░░██║██║██╔══██╗██╔══██╗╚══██╔══╝██╔════╝██╔══██╗████╗░████║
+#███████║██║██████╔╝██║░░██║░░░██║░░░█████╗░░███████║██╔████╔██║
+#██╔══██║██║██╔══██╗██║░░██║░░░██║░░░██╔══╝░░██╔══██║██║╚██╔╝██║
+#██║░░██║██║██║░░██║╚█████╔╝░░░██║░░░███████╗██║░░██║██║░╚═╝░██║
+#╚═╝░░╚═╝╚═╝╚═╝░░╚═╝░╚════╝░░░░╚═╝░░░╚══════╝╚═╝░░╚═╝╚═╝░░░░░╚═╝
+#description:
+#ENG: cobble breaker plugin which transforms the compressed cobble into the desired ore
+#FRA: plugin de cobble breaker qui permet de transformer la cobble compréssé en minerai désiré
+
+item: #name of the item to organize yourself, please do not put the same name twice | nom de l'item pour vous organiser, veuillez ne pas mettre 2 fois le meme nom
+    item: ["1", "0"] #["ID", "META"]
+    chance: 20 #Number of odds on the total of all odds | Nombre de chance sur le total de toute les chances 
+    message: "1GG tu as obtenu..." #Message When in use to the user | Message Lors de l'utilisation à l'utilisateur
+item2: 
+    item: ["2", "0"]
+    chance: 1
+    message: "2GG tu as obtenu..."
+item3: 
+    item: ["3", "0"]
+    chance: 10
+    message: "3GG tu as obtenu..."
+item4: 
+    item: ["4", "0"]
+    chance: 30
+    message: "4GG tu as obtenu..."
+
+...
